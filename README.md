@@ -40,7 +40,7 @@
 ```text
 ┌──────────────────────────────────────────────┐
 │  NAME      : VAIBHAV MISHRA                  │
-│  TYPE      : Software Developer / Builder    │
+│  TYPE      : Software Developer              │
 │  HABITAT   : VS Code, GitHub and late-night  │
 │              debugging sessions              │
 │  ABILITY   : Turns ideas into running code   │
