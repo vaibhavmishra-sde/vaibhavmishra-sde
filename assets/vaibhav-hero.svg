@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="vm-hero-title vm-hero-desc" xmlns:c2pa="http://c2pa.org/manifest">
   <title id="vm-hero-title">Vaibhav Mishra</title>
-  <desc id="vm-hero-desc">Vaibhav Mishra — BCA Student, Software Developer, Data Analyst, Full Stack and AI Enthusiast</desc>
+  <desc id="vm-hero-desc">Vaibhav Mishra — BCA Student, Software Developer,  Full Stack and AI Enthusiast</desc>
 
   <defs>
     <linearGradient id="vmHeroBg" x1="0" y1="0" x2="1" y2="1">
@@ -71,7 +71,7 @@
 
   <!-- Role line -->
   <text x="72" y="202" font-family="'Segoe UI',Arial,sans-serif" font-size="22" fill="#E5B5C7">
-    BCA Student  •  Software Developer  •  Data Analyst  •  Full Stack &amp; AI Enthusiast
+    BCA Student  •  Software Developer   •  Full Stack &amp; AI Enthusiast
   </text>
 
   <!-- Glowing underline -->
