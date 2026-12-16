@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-labelledby="vmHead3T" xmlns:c2pa="http://c2pa.org/manifest">
-<title id="vmHead3T">Section 03: TOOLKIT</title>
+<title id="vmHead3T"> TOOLKIT</title>
 <defs>
 <linearGradient id="vmHead3Bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#190B12"/><stop offset="100%" stop-color="#10070C"/></linearGradient>
 <linearGradient id="vmHead3Acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#701A3D"/><stop offset="50%" stop-color="#C77B9B"/><stop offset="100%" stop-color="#E5B5C7"/></linearGradient>
@@ -14,8 +14,8 @@
 <rect width="1000" height="110" fill="url(#vmHead3Bg)"/>
 <rect width="1000" height="110" fill="url(#vmHead3Grid)"/>
 <ellipse cx="150" cy="55.0" rx="260" ry="88.0" fill="url(#vmHead3Glow)"><animate attributeName="cx" values="150;850;150" dur="18s" repeatCount="indefinite"/></ellipse>
-<text x="30" y="88" font-family="Georgia,'Times New Roman',serif" font-size="92" font-weight="700" fill="#C77B9B" fill-opacity="0.16">03<animate attributeName="fill-opacity" values="0.10;0.26;0.10" dur="5s" repeatCount="indefinite"/></text>
-<text x="150" y="38" font-family="'JetBrains Mono','Courier New',monospace" font-size="13" letter-spacing="4" fill="#C77B9B">SECTION 03</text>
+<text x="30" y="88" font-family="Georgia,'Times New Roman',serif" font-size="92" font-weight="700" fill="#C77B9B" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.10;0.26;0.10" dur="5s" repeatCount="indefinite"/></text>
+<text x="150" y="38" font-family="'JetBrains Mono','Courier New',monospace" font-size="13" letter-spacing="4" fill="#C77B9B"></text>
 <text x="150" y="76" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" fill="#F8F0F3" letter-spacing="2">TOOLKIT</text>
 <text x="960" y="76" text-anchor="end" font-family="'JetBrains Mono','Courier New',monospace" font-size="13" fill="#E5B5C7" fill-opacity="0.8">tech stack</text>
 <rect x="150" y="92" width="810" height="2" rx="1" fill="#451126"/>
