@@ -4,7 +4,6 @@
 
 </div>
 <br/>
-
 <img src="assets/section-01-about.svg" alt=" About" width="100%"/>
 
 <img src="assets/about-card.svg" alt="I'm Vaibhav Mishra, a BCA student at Parul University (graduating 2028), passionate about building software that solves real-world problems. Current focus: Full Stack Development, AI and Machine Learning, Python, REST APIs and Backend, Databases and Data Analytics, Flutter, Data Structures and Algorithms." width="100%"/>
