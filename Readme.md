@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="assets/vaibhav-hero.svg" alt="Vaibhav Mishra — BCA Student, Software Developer,  Full Stack and AI Enthusiast" width="100%"/>
 
 </div>
